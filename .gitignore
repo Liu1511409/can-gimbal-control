@@ -1,0 +1,67 @@
+# ============================================================
+# Keil MDK-ARM 编译输出 / 中间文件
+# ============================================================
+MDK-ARM/can/
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+*.o
+*.d
+*.crf
+*.dep
+*.axf
+*.hex
+*.bin
+*.elf
+*.lst
+*.map
+*.htm
+*.lnp
+*.sct
+*.iex
+*.__i
+*.bak
+*.Bak
+*.build_log.htm
+
+# Keil 个人界面布局 / 选项文件（每台机器不一样，不要提交）
+*.uvguix.*
+*.uvoptx
+*.uvopt
+*.scvd
+
+# Keil 调试器本机配置（断点/外设设置，每台机器不一样）
+MDK-ARM/DebugConfig/
+
+# ARM CMSIS-DSP 官方静态库（体积近 200 MB，本地从 Keil 安装目录拷回即可）
+MDK-ARM/ARM/
+
+# CMSIS-DSP 源码与示例（工程未引用：include 路径只有 CMSIS/Include 与 ./my，
+# arm_math.h 由 MDK-ARM/my/arm_math.h 提供，实际链接 .lib，不需要源码）
+Drivers/CMSIS/DSP/Source/
+Drivers/CMSIS/DSP/Examples/
+Drivers/CMSIS/DSP/ComputeLibrary/
+Drivers/CMSIS/DSP/PrivateInclude/
+Drivers/CMSIS/NN/
+
+# ============================================================
+# STM32CubeMX 临时文件（.ioc 本身要提交，这些不要）
+# ============================================================
+*.mxproject.bak
+.mxproject.lock
+
+# ============================================================
+# 构建日志 / CubeMX 元数据（结论写进 tools/VERIFICATION_REPORT.md 即可）
+# ============================================================
+*.log
+.mxproject
+
+# ============================================================
+# 编辑器 / 系统垃圾
+# ============================================================
+.vscode/
+**/.vscode/
+*.lock
+*.swp
+*~
+Thumbs.db
+desktop.ini

@@ -1,0 +1,13 @@
+* text=auto
+*.c   text eol=crlf
+*.h   text eol=crlf
+*.s   text eol=crlf
+*.ioc text eol=crlf
+*.uvprojx text eol=crlf
+*.md  text eol=lf
+*.txt text eol=crlf
+*.gitignore text eol=lf
+*.gitattributes text eol=lf
+*.bat text eol=crlf
+
+# 全部源文件均为 UTF-8，统一走 text=auto 的换行规范化
